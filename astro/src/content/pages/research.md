@@ -18,9 +18,9 @@ My research group at Harvard focused on operating systems, networking, and novel
 of wireless sensor networks, consisting of tiny, battery-powered devices capable of collecting
 data and communicating locally via a low-power wireless radio.
 
-See my [publications and talks page](/pubs) for a list of my papers and talks.
+See my [publications and talks page](/posts/pubs) for a list of my papers and talks.
 
-See my [students page](/students) for more information on my students, advisees,
+See my [students page](/posts/students) for more information on my students, advisees,
 and postdocs.
 
 Some of our research projects included:
